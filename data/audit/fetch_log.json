@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T08:46:12.352549",
-  "record_count": 1918,
+  "timestamp": "2026-12-10T08:53:42.608232",
+  "record_count": 1919,
   "warnings": [
     "fred:us_10y_real_rate: loaded via public CSV (set FRED_API_KEY for API)",
     "fred:us_cpi_yoy: loaded via public CSV (set FRED_API_KEY for API)",
